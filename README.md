@@ -7,7 +7,7 @@ Ingeniero Civil en Informática por la Universidad del Bío-Bío (Concepción, C
 ### En qué he trabajado
 - **Ilustre Municipalidad de Concepción**: plataforma **“Libro de Obras Digital”** en producción (Fastify, Next.js 16, React Native/Expo, PostgreSQL), arquitectura móvil offline-first (SQLCipher, patrón Outbox, GPS), adaptación a la Ley N° 21.739 y pistas de auditoría inmutables con hashes SHA-256.
 - **KODA**: plataforma SaaS multi-tenant (FastAPI, PydanticAI, Nuxt 4, PostgreSQL 17) con agente conversacional multi-LLM en WhatsApp, sincronización bidireccional con Google Calendar OAuth2, notificaciones en tiempo real (SSE + `LISTEN/NOTIFY`) y derivación *human-in-the-loop*.
-- **F.A.M.A. (Tesis de Grado)**: plataforma web MLOps híbrida (local + GCS) con ciclo cerrado de *Active Learning* en PyTorch/CUDA, FastAPI y Next.js, respaldada por 84 ADRs y +2.200 tests automatizados.
+- **F.A.M.A. (Tesis de Grado)**: plataforma web MLOps híbrida (local + GCS) con ciclo cerrado de *Active Learning* en PyTorch/CUDA, FastAPI y Next.js, respaldada por 84 ADRs y una suite de tests automatizados (Pytest y Vitest).
 - **CITEC (Universidad del Bío-Bío)**: ERP de facturación Full-Stack con API REST de 47 endpoints (Node.js, Express, TypeScript, MySQL), validaciones tributarias SII/IVA, generación automática de PDFs y módulos en React.
 
 > Gran parte de mi trabajo productivo e institucional reside en repositorios privados.

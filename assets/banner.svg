@@ -30,6 +30,6 @@
 
   <!-- Subtitle -->
   <text x="44" y="99" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0.2">
-    Plataformas Offline-First · Agentes Multi-LLM · Active Learning · +2.200 Tests
+    Plataformas Offline-First · Agentes Multi-LLM · Active Learning · Testing &amp; CI/CD
   </text>
 </svg>
