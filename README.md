@@ -1,8 +1,10 @@
 # Hola, soy Kevin 👋
 
-<img src="./assets/banner.svg" width="680" alt="Ingeniero de Software Full-Stack · IA & MLOps" />
+<img src="./assets/banner.svg" width="580" alt="Ingeniero Full Stack · IA / Agentes Multi-LLM · MLOps / Offline-First · Docker · GCS" />
 
 Ingeniero Civil en Informática por la Universidad del Bío-Bío (Concepción, Chile), enfocado en desarrollo full-stack, agentes conversacionales de IA y machine learning aplicado.
+
+<p align="center"><img src="./assets/coder.svg" width="340" alt="Personaje pixel art de Kevin Cárdenas programando con una taza de café" /></p>
 
 ### En qué he trabajado
 - **Ilustre Municipalidad de Concepción**: plataforma **“Libro de Obras Digital”** en producción (Fastify, Next.js 16, React Native/Expo, PostgreSQL), arquitectura móvil offline-first (SQLCipher, patrón Outbox, GPS), adaptación a la Ley N° 21.739 y pistas de auditoría inmutables con hashes SHA-256.
